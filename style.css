@@ -658,3 +658,7 @@ body.dark select {
     padding: 12px;
   }
 }
+
+body {
+    background: red !important;
+}
